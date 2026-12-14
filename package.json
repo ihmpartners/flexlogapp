@@ -1,0 +1,14 @@
+{
+  "name": "flexlogapp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev --port 8788",
+    "release": "node scripts/release.mjs",
+    "deploy": "node scripts/release.mjs --deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.170.0"
+  }
+}

@@ -1,0 +1,7 @@
+# Flex Log app: the offline phone app (HTML, JS, service worker, icons).
+# A static-assets-only Worker. The API lives in the flextrack repo.
+name = "flexlogapp"
+compatibility_date = "2026-06-01"
+
+[assets]
+directory = "./public"
